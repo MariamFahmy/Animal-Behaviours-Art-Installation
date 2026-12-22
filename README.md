@@ -1,4 +1,5 @@
-# https://animal-behaviours.vercel.app/
+# Live Demo: https://animal-behaviours.vercel.app/
+Use arrow keys to move the mother duck.
 
 # Animal Behaviours Three.js Interactive Art Installation
 
